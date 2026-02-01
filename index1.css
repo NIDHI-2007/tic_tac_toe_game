@@ -1,0 +1,84 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+body {
+    background-image: url("./assets.png"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;           /* remove repeat */
+    background-attachment: fixed;  
+}
+
+.wrapper {
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    grid-template-rows: auto auto auto;
+    justify-items: center;              
+    align-content: center;             
+    row-gap: 1.5rem;                    
+    padding: 1rem;
+}
+
+.game-info {
+    padding: 0.5rem 1.2rem;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(6px);
+    font-weight: 600;
+    color: white;
+}
+
+.tic-tac-toe {
+    width: 90%;
+    max-width: 22rem;
+    aspect-ratio: 1/1;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.3rem;
+    backdrop-filter: blur(6px);
+}
+
+.box {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: transparent;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    color: white;
+    cursor: pointer;
+}
+
+.btn {
+    padding: 0.6rem 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(6px);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
